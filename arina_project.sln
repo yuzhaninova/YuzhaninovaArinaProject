@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "arina_project", "arina_project.csproj", "{F9CC4A57-D2C3-4973-89C4-BDF740CA3252}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WarehouseCore", "WarehouseCore\WarehouseCore.csproj", "{2E0B8236-A60E-442E-BF42-23D01F057F56}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Warehouse.Tests", "Warehouse.Tests\Warehouse.Tests.csproj", "{6AB0B5AB-9134-45C6-A711-7671C8C797B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9CC4A57-D2C3-4973-89C4-BDF740CA3252}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9CC4A57-D2C3-4973-89C4-BDF740CA3252}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9CC4A57-D2C3-4973-89C4-BDF740CA3252}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9CC4A57-D2C3-4973-89C4-BDF740CA3252}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E0B8236-A60E-442E-BF42-23D01F057F56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E0B8236-A60E-442E-BF42-23D01F057F56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E0B8236-A60E-442E-BF42-23D01F057F56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E0B8236-A60E-442E-BF42-23D01F057F56}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AB0B5AB-9134-45C6-A711-7671C8C797B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AB0B5AB-9134-45C6-A711-7671C8C797B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AB0B5AB-9134-45C6-A711-7671C8C797B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AB0B5AB-9134-45C6-A711-7671C8C797B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
